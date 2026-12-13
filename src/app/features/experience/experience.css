@@ -95,9 +95,50 @@ h3 {
   color: var(--text);
 }
 
-.client {
-  color: var(--text-muted);
-  font-weight: 400;
+.engagements {
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.engagement {
+  padding-left: 1rem;
+  border-left: 2px solid var(--border);
+  scroll-margin-top: calc(var(--header-height) + 1.5rem);
+}
+
+.engagement:first-child {
+  border-left-color: var(--accent);
+}
+
+.engagement + .engagement {
+  margin-top: 1.75rem;
+}
+
+.engagement-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+}
+
+h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.engagement-period {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-subtle);
+}
+
+.engagement .domain {
+  margin-top: 0.375rem;
 }
 
 .domain {

@@ -43,16 +43,31 @@ export interface SkillGroup {
   readonly skills: readonly string[];
 }
 
-export interface Experience {
+/** A client engagement delivered while employed at a consultancy. */
+export interface ClientEngagement {
+  /** Anchor id; rendered as `experience-<id>` so work items can link to it. */
   readonly id: string;
-  readonly company: string;
-  readonly client?: string;
-  readonly role: string;
+  readonly client: string;
   readonly period: string;
-  readonly location: string;
   readonly domain: string;
   readonly highlights: readonly string[];
   readonly stack: readonly string[];
+}
+
+/**
+ * One employer. Direct roles describe the work via `domain`/`highlights`/`stack`;
+ * consultancy roles list each client under `engagements` instead (newest first).
+ */
+export interface Experience {
+  readonly id: string;
+  readonly company: string;
+  readonly role: string;
+  readonly period: string;
+  readonly location: string;
+  readonly domain?: string;
+  readonly highlights?: readonly string[];
+  readonly stack?: readonly string[];
+  readonly engagements?: readonly ClientEngagement[];
 }
 
 export interface WorkItem {

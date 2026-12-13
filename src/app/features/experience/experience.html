@@ -15,28 +15,48 @@
         <article class="card">
           <header>
             <h3>{{ job.role }}</h3>
-            <p class="company">
-              {{ job.company }}
-              @if (job.client) {
-                <span class="client">· Client: {{ job.client }}</span>
-              }
-            </p>
-            <p class="domain">{{ job.domain }}</p>
+            <p class="company">{{ job.company }}</p>
+            @if (job.domain) {
+              <p class="domain">{{ job.domain }}</p>
+            }
           </header>
 
-          <ul class="highlights">
-            @for (point of job.highlights; track $index) {
-              <li>{{ point }}</li>
-            }
-          </ul>
-
-          <ul class="chips chips-sm" aria-label="Technologies">
-            @for (tech of job.stack; track tech) {
-              <li class="chip">{{ tech }}</li>
-            }
-          </ul>
+          @if (job.engagements?.length) {
+            <ol class="engagements" aria-label="Client engagements">
+              @for (eng of job.engagements; track eng.id) {
+                <li class="engagement" [id]="'experience-' + eng.id">
+                  <header class="engagement-header">
+                    <h4>Client: {{ eng.client }}</h4>
+                    <p class="engagement-period">{{ eng.period }}</p>
+                  </header>
+                  <p class="domain">{{ eng.domain }}</p>
+                  <ng-container *ngTemplateOutlet="details; context: { $implicit: eng }" />
+                </li>
+              }
+            </ol>
+          } @else {
+            <ng-container *ngTemplateOutlet="details; context: { $implicit: job }" />
+          }
         </article>
       </li>
     }
   </ol>
 </div>
+
+<ng-template #details let-item>
+  @if (item.highlights?.length) {
+    <ul class="highlights">
+      @for (point of item.highlights; track $index) {
+        <li>{{ point }}</li>
+      }
+    </ul>
+  }
+
+  @if (item.stack?.length) {
+    <ul class="chips chips-sm" aria-label="Technologies">
+      @for (tech of item.stack; track tech) {
+        <li class="chip">{{ tech }}</li>
+      }
+    </ul>
+  }
+</ng-template>

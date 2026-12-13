@@ -2,36 +2,39 @@ import { Experience, WorkItem } from './models';
 
 export const EXPERIENCE: readonly Experience[] = [
   {
-    id: 'five9',
+    id: 'miratech',
     company: 'Miratech',
-    client: 'Five9',
     role: 'Senior Software Engineer',
-    period: 'Nov 2025 – Present',
+    period: 'Aug 2022 – Present',
     location: 'Remote',
-    domain: 'Contact Center',
-    highlights: [
-      'Design and build cloud microservices and APIs for Five9’s omnichannel contact center platform, serving real-time voice, digital messaging and AI-driven customer interactions.',
-      'Build high-availability Java and Spring Boot services on Kubernetes, using bounded thread pools and asynchronous processing to hold latency stable under production traffic.',
-      'Instrument services with structured logging, metrics and distributed tracing, giving on-call engineers request-level traces across service boundaries.',
-      'Lead design discussions and review merge requests, standardizing API contracts, error handling and logging patterns across services.',
+    engagements: [
+      {
+        id: 'five9',
+        client: 'Five9',
+        period: 'Nov 2025 – Present',
+        domain: 'Contact Center',
+        highlights: [
+          'Design and build cloud microservices and APIs for Five9’s omnichannel contact center platform, serving real-time voice, digital messaging and AI-driven customer interactions.',
+          'Build high-availability Java and Spring Boot services on Kubernetes, using bounded thread pools and asynchronous processing to hold latency stable under production traffic.',
+          'Instrument services with structured logging, metrics and distributed tracing, giving on-call engineers request-level traces across service boundaries.',
+          'Lead design discussions and review merge requests, standardizing API contracts, error handling and logging patterns across services.',
+        ],
+        stack: ['Java 17 & 21', 'Spring Boot', 'gRPC', 'REST', 'Kafka', 'Redis', 'MongoDB', 'Kubernetes', 'AWS'],
+      },
+      {
+        id: 'blackrock',
+        client: 'BlackRock',
+        period: 'Aug 2022 – Nov 2025',
+        domain: 'Investment Management',
+        highlights: [
+          'Developed backend services for Astra, BlackRock’s investment management platform, processing portfolio and market data for institutional workflows.',
+          'Built gRPC and Protocol Buffers APIs over HTTP/2 on latency-sensitive paths, replacing JSON over HTTP/1.1.',
+          'Built Kafka event pipelines that moved Astra from synchronous request flows to an event-driven model, and added Redis caching for frequently requested reference data.',
+          'Raised unit-test coverage to 95% with JUnit, Mockito and SonarQube quality gates, and introduced multithreaded processing for independent portfolio computations.',
+        ],
+        stack: ['Java 17', 'Spring Boot', 'gRPC', 'Protocol Buffers', 'HTTP/2', 'Kafka', 'Redis', 'Angular', 'JUnit', 'Mockito'],
+      },
     ],
-    stack: ['Java 17 & 21', 'Spring Boot', 'gRPC', 'REST', 'Kafka', 'Redis', 'MongoDB', 'Kubernetes', 'AWS'],
-  },
-  {
-    id: 'blackrock',
-    company: 'Miratech',
-    client: 'BlackRock',
-    role: 'Senior Software Engineer',
-    period: 'Aug 2022 – Nov 2025',
-    location: 'Remote',
-    domain: 'Investment Management',
-    highlights: [
-      'Developed backend services for Astra, BlackRock’s investment management platform, processing portfolio and market data for institutional workflows.',
-      'Built gRPC and Protocol Buffers APIs over HTTP/2 on latency-sensitive paths, replacing JSON over HTTP/1.1.',
-      'Built Kafka event pipelines that moved Astra from synchronous request flows to an event-driven model, and added Redis caching for frequently requested reference data.',
-      'Raised unit-test coverage to 95% with JUnit, Mockito and SonarQube quality gates, and introduced multithreaded processing for independent portfolio computations.',
-    ],
-    stack: ['Java 17', 'Spring Boot', 'gRPC', 'Protocol Buffers', 'HTTP/2', 'Kafka', 'Redis', 'Angular', 'JUnit', 'Mockito'],
   },
   {
     id: 'artha',
