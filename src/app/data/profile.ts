@@ -40,7 +40,7 @@ export const HIGHLIGHTS: readonly Highlight[] = [
   { value: '10+', label: 'Years experience', detail: 'Building enterprise Java systems since 2016' },
   { value: '5', label: 'Engineers led', detail: 'Technical lead on the Artha banking platform' },
   { value: '95%', label: 'Unit test coverage', detail: 'Raised on BlackRock’s Astra platform' },
-  { value: '5', label: 'Industry domains', detail: 'Contact center, investments, banking, identity, lab compliance' },
+  { value: '5', label: 'Industry domains', detail: 'Contact center, investment management, banking, identity, lab compliance' },
 ];
 
 export const EDUCATION: readonly Education[] = [
