@@ -51,5 +51,8 @@ import { SectionHeading } from '../../shared/section-heading';
 })
 export class About {
   protected readonly profile = PROFILE;
-  protected readonly domains = EXPERIENCE.map((job) => job.domain);
+  // Consultancy roles carry their domains on each client engagement rather than on the job itself.
+  protected readonly domains = EXPERIENCE.flatMap((job) =>
+    job.engagements ? job.engagements.map((eng) => eng.domain) : job.domain ? [job.domain] : [],
+  );
 }
