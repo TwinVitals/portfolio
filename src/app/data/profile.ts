@@ -7,14 +7,14 @@ export const PROFILE: Profile = {
   currentRole: 'Currently at Miratech, building for Five9',
   headline: 'Senior Software Engineer building scalable backend systems.',
   intro:
-    '9 years of experience designing and building Java and Spring Boot systems across distributed ' +
+    '10 years of experience designing and building Java and Spring Boot systems across distributed ' +
     'platforms, investment management, digital banking, payments and enterprise applications.',
   about: [
-    'I’m a backend engineer who has spent the last nine years building Java and Spring Boot systems ' +
+    'I’m a backend engineer who has spent the last ten years building Java and Spring Boot systems ' +
       'for businesses where reliability is not optional — contact-center platforms handling real-time ' +
       'voice and messaging, investment management systems processing portfolio and market data, and ' +
       'digital banking and payment flows.',
-    'Most of my work is in distributed systems: designing microservices on Kubernetes and AWS, ' +
+    'Most of my work is in distributed systems: designing microservices on Kubernetes and GCP, ' +
       'connecting them with gRPC, REST and Kafka, and owning features end to end — from system design ' +
       'and code review through testing and production support.',
     'At PureSoftware I led a team of five engineers, setting technical direction for a digital banking ' +
@@ -33,11 +33,11 @@ export const PROFILE: Profile = {
   },
   resumeUrl: 'resume/Navneet_Kumar_Senior_Software_Engineer.pdf',
   photo: { src: 'images/navneet-kumar.jpg', alt: 'Navneet Kumar, Senior Software Engineer' },
-  heroSkills: ['Java', 'Spring Boot', 'Microservices', 'Kafka', 'gRPC', 'AWS', 'Kubernetes'],
+  heroSkills: ['Java', 'Spring Boot', 'Microservices', 'Kafka', 'gRPC', 'GCP', 'Kubernetes'],
 };
 
 export const HIGHLIGHTS: readonly Highlight[] = [
-  { value: '9+', label: 'Years experience', detail: 'Building enterprise Java systems since 2016' },
+  { value: '10+', label: 'Years experience', detail: 'Building enterprise Java systems since 2016' },
   { value: '5', label: 'Engineers led', detail: 'Technical lead on the Artha banking platform' },
   { value: '95%', label: 'Unit test coverage', detail: 'Raised on BlackRock’s Astra platform' },
   { value: '5', label: 'Industry domains', detail: 'Contact center, investments, banking, identity, lab compliance' },

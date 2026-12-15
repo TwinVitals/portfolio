@@ -7,7 +7,7 @@ export const SKILL_GROUPS: readonly SkillGroup[] = [
     skills: ['Spring Boot', 'Spring MVC', 'Microservices', 'REST', 'gRPC', 'Protocol Buffers', 'HTTP/2'],
   },
   { label: 'Data & Messaging', skills: ['Kafka', 'Redis', 'MongoDB', 'MySQL'] },
-  { label: 'Cloud & DevOps', skills: ['AWS', 'Kubernetes', 'Docker', 'CI/CD'] },
+  { label: 'Cloud & DevOps', skills: ['GCP', 'Kubernetes', 'Docker', 'CI/CD'] },
   { label: 'Frontend', skills: ['Angular', 'RxJS'] },
   {
     label: 'Architecture',

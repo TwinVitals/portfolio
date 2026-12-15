@@ -19,7 +19,7 @@ export const EXPERIENCE: readonly Experience[] = [
           'Instrument services with structured logging, metrics and distributed tracing, giving on-call engineers request-level traces across service boundaries.',
           'Lead design discussions and review merge requests, standardizing API contracts, error handling and logging patterns across services.',
         ],
-        stack: ['Java 17 & 21', 'Spring Boot', 'gRPC', 'REST', 'Kafka', 'Redis', 'MongoDB', 'Kubernetes', 'AWS'],
+        stack: ['Java 17 & 21', 'Spring Boot', 'gRPC', 'REST', 'Kafka', 'Redis', 'MongoDB', 'Kubernetes', 'GCP'],
       },
       {
         id: 'blackrock',
@@ -87,7 +87,7 @@ export const SELECTED_WORK: readonly WorkItem[] = [
     title: 'Omnichannel Contact Center',
     context: 'Five9',
     description: 'Building distributed cloud services supporting real-time contact-center experiences.',
-    stack: ['Java', 'Spring Boot', 'Kubernetes', 'Kafka', 'gRPC', 'AWS'],
+    stack: ['Java', 'Spring Boot', 'Kubernetes', 'Kafka', 'gRPC', 'GCP'],
     experienceId: 'five9',
   },
   {
